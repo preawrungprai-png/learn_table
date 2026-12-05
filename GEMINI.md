@@ -6,7 +6,7 @@ description: Workspace rules for learn_table — always push code changes to Git
 
 1. **Always Push Latest Code to GitHub After Changes:**
    - Every time code or project files in this workspace are modified (and verified with tests/build), stage, commit, and push the latest changes to the `main` branch of `https://github.com/preawrungprai-png/learn_table.git`.
-   - When frontend/application code changes, rebuild (`npm.cmd run build`) and update the `gh-pages` branch so `https://preawrungprai-png.github.io/learn_table/` stays up to date.
+   - Pushing to `main` automatically triggers `.github/workflows/deploy.yml` to run tests, build, and deploy to GitHub Pages (`https://preawrungprai-png.github.io/learn_table/`).
    - Read the GitHub Personal Access Token dynamically from `github.md` at push time without printing the token or saving credentials into `.git/config`.
 
 2. **Never Commit Sensitive Files:**
@@ -14,3 +14,4 @@ description: Workspace rules for learn_table — always push code changes to Git
 
 3. **Windows PowerShell Tooling:**
    - Use `npm.cmd` and `npx.cmd` instead of `npm` / `npx` in Windows PowerShell.
+
